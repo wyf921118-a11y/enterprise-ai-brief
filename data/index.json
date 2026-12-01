@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-01",
     "2026-11-27",
     "2026-11-26",
     "2026-11-25",
@@ -102,6 +103,74 @@
     "2026-06-22"
   ],
   "briefs": {
+    "2026-12-01": {
+      "date": "2026-12-01",
+      "generated_at": "2026-12-01T10:12:40.935901+08:00",
+      "top6": [
+        {
+          "title": "继 Anthropic 之后，OpenAI 奥尔特曼与布罗克曼呼吁为超级智能设动态上限",
+          "url": "https://aihot.news/items/e8bxffb0wu0rlxllo1g0army2",
+          "source": "AI HOT · IT之家·人工智能",
+          "summary": "在 Dario Amodei 提出前沿 AI 发展节奏立法方案数小时后，OpenAI 的 Sam Altman 与 Greg Brockman 发布基调相近的博客，提议针对超级智能设置动态智能上限，并要求企业按能力阈值证明安全保障。",
+          "region": "international"
+        },
+        {
+          "title": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
+          "url": "https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp",
+          "source": "AI HOT · Google Blog：AI（RSS）",
+          "summary": "Google 博客专访 Google Antigravity 负责人 Varun Mohan，介绍团队近期在 Antigravity 中推出 Gemini 4 Neon、Hydrogen、Carbon 及 Orchestrator、/swarm、Remote Agents 等智能体功能。",
+          "region": "international"
+        },
+        {
+          "title": "Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体",
+          "url": "https://aihot.news/items/z4eqhh1qy74gpxp4ipt3pk2yo",
+          "source": "AI HOT · X：Rohan Paul (@rohanpaul_ai)",
+          "summary": "Google Research 宣布 3D Hadwiger 覆盖猜想被解决：8 个更小副本总能覆盖任意 3D 凸体，此前的最优上界为 14，该问题自 1957 年开放至今。",
+          "region": "international"
+        },
+        {
+          "title": "第二十八届中国国际高新技术成果交易会AI 先锋论坛之主论坛：“大模型与智能体行业前沿应用论坛”成功举办",
+          "url": "https://www.leiphone.com/category/aijuejinzhi/pwdtzfNlrT3ZITRs.html",
+          "source": "雷峰网",
+          "summary": "导语：模型能力只是起点，行业知识、业务流程与工程体系，决定AI能否真正创造产业价值。 作者：张岂萍 编辑：张 驰 机器人在展台完成一次抓取，和它在仓库里连续处理不同尺寸的货箱，是两回事。医疗模型答对一道题，也不等于能进入临床。 AI要真正进入产业，还得适应复杂任务、融入行业流程，并创造实际价值。",
+          "region": "domestic"
+        },
+        {
+          "title": "空调巨头涌向AI机房，液冷市场要变天了？",
+          "url": "https://www.leiphone.com/category/weiwu/FVNc10tdKoJ2UYZc.html",
+          "source": "雷峰网",
+          "summary": "过去几十年，格力、美的、海尔最擅长的一件事，是让人们生活得更凉快。 如今，这些空调巨头开始琢磨另一件事：如何让高速运转的AI芯片不至于热得“罢工”。 2026年，三家企业几乎同时加快了在液冷领域的布局。",
+          "region": "domestic"
+        },
+        {
+          "title": "这轮AI红利，还有打工人的份吗？",
+          "url": "https://mp.weixin.qq.com/s?__biz=MTQzMjE1NjQwMQ==&mid=2656224022&idx=1&sn=651f6f32baee9ac0818ae9f29fe3adce",
+          "source": "虎嗅APP",
+          "summary": "给员工发工资，还是给AI充钱，这道选择题已经摆在了不少老板面前。 刚刚过去的周末，中美科技圈分别刷屏了两篇长文。一篇是前OpenAI研究员、被投资圈称为“AI股神”的 Leopold Aschenbrenner 写给投资人的167页信件；另一篇是 《后AI时代最重要的问题》 ，作者为《黑神话：悟空》制作人、游戏科学创始人冯骥。",
+          "region": "domestic"
+        }
+      ],
+      "industry_trends": [
+        {
+          "title": "超级智能治理首次形成头部共振，自动化替代同步被量化，企业需合规与预算双轨应对",
+          "summary": "信号：Amodei 提出前沿 AI 立法方案数小时后，OpenAI 的 Altman 与 Brockman 发基调相近博客，提议为超级智能设动态上限、按能力阈值证明安全保障，两大头部首次同日同口径（事实）；Leopold 信预测 2027 年底头部实验室 95% 研发自动化，Anthropic 数据显示研究员每小时对应 agent 工时从 2 月 0.2 增至 8 月 19，人均月算力折算约 220 万美元超工资（口径未披露）。机制：厂商在监管成形前抢占框架定义权（推断）。业务影响：采购应把能力阈值合规纳入多模型评估，把人力/算力配比纳入预算，替代弹性被量化意味着预算结构先于组织结构变化。验证指标：立法草案、agent 工时披露口径、Leopold 预测兑现度。"
+        },
+        {
+          "title": "编码智能体进入工程体系与系统底座阶段：多智能体审查、自维护仓库、跨会话架构与文件系统级安全同日并现",
+          "summary": "信号：Google Antigravity 推出 Orchestrator、/swarm、Remote Agents；Copilot code review 以多个互补审查智能体重建档位并新增高风险 PR 的 Max 档；腾讯开源 LoopForge 让仓库 24 小时自维护；华为 Hyper-Agent 把 Session 降为调度资源、跨会话跨 IM 接续；YoloFS 在文件系统层兜底 Agent 破坏性操作（8/11 纠错）；Schmid 解析 swarm 并行范式；Cursor 并入 Grok Build；高交会确认工程体系决定价值（均为事实）。机制：生成能力趋同后竞争转向编排、治理、沙箱与上下文系统层（推断）。业务影响：编码智能体选型应从生成质量扩展到审查自动化、权限边界与可回放。验证指标：自维护仓库缺陷率、审查误报率、跨会话接续成功率。"
+        },
+        {
+          "title": "前沿能力与开源组件继续外溢，产业纵深分化：物理层吃量、垂直 Agent 用经营指标说话、概念型 AI 营销开始混杂",
+          "summary": "信号：Gemini 4 解决 1957 年开放的 3D Hadwiger 猜想（上界 14→8）；Mistral 开源 1.24B 多模态嵌入 Clipstral；阶跃发布 Step 5 主打智能体任务（均为事实）。纵深分化：算力物理层——格力系、美的（超 10 亿元、12 条产线）、海尔同日加码液冷，中金预测 2026 年市场约 1147 亿元、增 273%（机构预测）；垂直 Agent——Accio ARR 破 1 亿美元、120 余家品牌登记共建，企业级 AI 视频以 RSI 按验收调优（厂商口径）；概念型——AI 原生汽车与智能 CNC 含量未披露（事实）。机制：能力商品化后价值向基础设施与垂直流程迁移（推断）。验证指标：液冷实际订单、Accio 留存、开源嵌入模型私有数据检索质量。"
+        }
+      ],
+      "capital_moves": [
+        {
+          "title": "当日未出现可核实的重大企业 AI 资本事件",
+          "summary": "今日合格信息池中没有任何资本分类事件；剔除硬件、芯片、汽车等非企业 AI 口径后，无融资、并购、估值类材料可供资本动态综合判断。本栏目今日不作推断，不以无关资讯填充。"
+        }
+      ]
+    },
     "2026-11-27": {
       "date": "2026-11-27",
       "generated_at": "2026-11-27T10:13:20.560660+08:00",
