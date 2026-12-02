@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-02",
     "2026-12-01",
     "2026-11-27",
     "2026-11-26",
@@ -103,6 +104,74 @@
     "2026-06-22"
   ],
   "briefs": {
+    "2026-12-02": {
+      "date": "2026-12-02",
+      "generated_at": "2026-12-02T10:16:30.135924+08:00",
+      "top6": [
+        {
+          "title": "OpenAI 与 AWS 扩大合作，Cyber 模型登陆 Amazon Bedrock 并推出 Daybreak 安全方案",
+          "url": "https://aihot.news/items/dgbsz4t9tt6668g8lrvwonamh",
+          "source": "AI HOT · OpenAI 官网动态",
+          "summary": "OpenAI 宣布扩大与 AWS 的合作，将 Cyber 模型接入 Amazon Bedrock，面向企业网络安全防御与 AI 落地。",
+          "region": "international"
+        },
+        {
+          "title": "Anthropic 介绍 Claude Code 动态工作流：一句话让子智能体团队跑任务",
+          "url": "https://aihot.news/items/c9nzfjb17ij3wgah6fnb4go8y",
+          "source": "AI HOT · X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+          "summary": "Anthropic 开发者关系员工 Ado Kukic 发布 Advent of Claude 2026 Day 1 内容，演示 Claude Code 的动态工作流。说一句 use a workflow，Claude 会编写一个脚本来运行整组子智能体，循环和结果都在代码中，上下文只会看到最终答案。",
+          "region": "international"
+        },
+        {
+          "title": "Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文",
+          "url": "https://aihot.news/items/w2f5x9l7dqcfh5p2kov0st39p",
+          "source": "AI HOT · Latent Space（RSS）",
+          "summary": "Latent Space 的 AINews 期刊汇总 12 月 1 日动态。",
+          "region": "international"
+        },
+        {
+          "title": "阿里的 Qwen4-Max 能当我们的炒股搭子吗？我们真金白银做了一场测试",
+          "url": "https://www.leiphone.com/category/yanxishe/h6FZKAt9ssx3vNvZ.html",
+          "source": "雷峰网",
+          "summary": "让四家国产大模型同样的金融分析任务：只有 Qwen4-Max 默认档的 Excel 打开重算无错误值，DeepSeek 最便宜，Kimi 最慢也最贵。 作者丨 Rhea 编辑丨李娜 岑峰 11 月 16 日下午，我们的一位编辑在手机银行里买了 2,000 块钱的黄金，成交价 828.44 元一克，到手 2.4142 克。 今年黄金市场的行情并不太好。",
+          "region": "domestic"
+        },
+        {
+          "title": "百度开源文心Unlimited SVG，像人一样画出原始图像，0.5B 本地一键跑",
+          "url": "https://www.leiphone.com/category/industrynews/gu8oO7GkK7kxTTHG.html",
+          "source": "雷峰网",
+          "summary": "12月1日，百度正式发布并开源文心 Unlimited SVG，能够以人类画师临摹作品的方式，一笔一画复刻原始图像，最终输出高度可编辑、可修改 SVG 矢量图。",
+          "region": "domestic"
+        },
+        {
+          "title": "Serverless Harness：日 2000 万任务的 Qoder 云端托管智能体架构跃迁",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512981&idx=1&sn=fb75c04d79ae41f39f89bc3443a9f9a8",
+          "source": "阿里技术",
+          "summary": "为支撑 QCA 日任务量的增长，我们重构了编排与沙箱基础设施",
+          "region": "domestic"
+        }
+      ],
+      "industry_trends": [
+        {
+          "title": "云端托管智能体进入百倍规模化生产验证，运行环境与监督层成为主战场",
+          "summary": "当日信号（事实）：阿里披露 Qoder 云端智能体日任务量三个月从十万级增至2000多万，经解耦重构后生产指标为会话启动 P99 低于500毫秒、单用户1万并发、沙箱成本约为常驻模式1%；TRAE宝2.0把执行拆为移动端交办+云端电脑执行，本地关机任务继续；Claude Code 演示一句话生成脚本编排子智能体团队；JetBrains 承认开发入口迁移并重组产品边界；DeepSeek super-agent 原型实测首跑五任务全部静默跳过、补发后完成、成本3.99元。机制（推断）：任务生命周期与执行环境解耦是规模化前提，调度层引入的单通道监督风险开始被实测暴露。业务影响：托管智能体选型应以延迟、并发、成本、审计回放与失败显式告警为验收项。验证指标：QCA 指标第三方复现、TRAE 灰度转全量留存、super-agent 对静默失败的修复。"
+        },
+        {
+          "title": "多模态生成进入专业生产链路：价格锚公开、小模型下探与“代码生成视觉”路线分流",
+          "summary": "当日信号（事实）：Seed Audio 1.5 单次生成提至6分钟、支持30语种翻配与音频分轨；Seed TTS 3.0 定价1.5元/万字符，官方称中文约为 Eleven V4 的二分之一、其他语种约四分之一；豆包工作接入即梦插件形成短剧批量生产工作流；百度开源0.5B文心Unlimited SVG 实时生成万级token可编辑矢量图；GLM-5.4 实测创作质量获偏好但每项超6小时、148万词元；Claude 纯代码生成 PPT 刷屏，头部开发者论证代码生成视觉已在多场景优于专用图像模型。机制（推断）：生成能力商品化后竞争转向专业工作流整合（分轨、图层、工程文件）与单位成本，代码作为通用生成介质与专用多模态形成路线分流。业务影响：视听本地化与结构化视觉生产成本重构，选型需权衡质量、时长与词元成本。验证指标：Seed TTS 第三方价格质量复测、SVG 在 CAD 场景可用率、泛Coding单位交付成本曲线。"
+        },
+        {
+          "title": "企业侧AI经济性与信任基础设施显性化：可重算交付、加权token成本与数据处置价格",
+          "summary": "当日信号（事实）：雷峰网四模型投研实测中五份Excel底稿仅 Qwen4-Max 默认档打开重算无错误值、更高推理档反而部分更差、其成本约为 DeepSeek 九倍；OpenRouter 测算354个付费模型中位价 $0.41/$1.93、流量加权 $0.09/$0.50、缓存与推理设置可降本72%；DeepSeek 开源昇腾生产级推理代码并披露 P50 首字277ms、每卡时收入118元；Character.AI 破产拍卖2100万账户数据仅获匿名买家1000万美元报价；OpenAI Cyber 模型登陆 Bedrock 配套安全方案。机制（推断）：可重算验证、加权成本与数据处置条款正取代能力演示成为企业采购语言。业务影响：AI立项应以可重算交付物验收、按加权价建模成本、把破产情形数据归属写入供应商合同。验证指标：OpenRouter 口径月度追踪、拍卖法院裁定、昇腾指标第三方复现。边界观察（事实）：池内另混入汽车品牌访谈等非AI主业内容，概念稀释延续12-01观察。"
+        }
+      ],
+      "capital_moves": [
+        {
+          "title": "OpenAI 2000亿美元融资推进受阻，上季度亏损约135亿美元",
+          "summary": "据 Financial Times 报道（The Decoder 转述），OpenAI 计划中的2000亿美元融资推进困难：目标已从最初3000亿美元下调，估值从至少1.4万亿美元降至1.25万亿美元，并延长投资者决定期限；上季度约135亿美元亏损令投资者迟疑。本条为资本事件，仅用于资本动态综合判断，不进入今日必看与行业趋势。"
+        }
+      ]
+    },
     "2026-12-01": {
       "date": "2026-12-01",
       "generated_at": "2026-12-01T10:12:40.935901+08:00",
