@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-03",
     "2026-12-02",
     "2026-12-01",
     "2026-11-27",
@@ -104,6 +105,74 @@
     "2026-06-22"
   ],
   "briefs": {
+    "2026-12-03": {
+      "date": "2026-12-03",
+      "generated_at": "2026-12-03T10:20:06.772744+08:00",
+      "top6": [
+        {
+          "title": "Mistral 发布生成内容标记与检测工具",
+          "url": "https://aihot.news/items/v1m0m6kqoatp2d26k1lba56kr",
+          "source": "AI HOT · Mistral AI：News（网页）",
+          "summary": "Mistral 宣布在其产品与推理层上线生成内容标记和检测能力，采用水印和符合 C2PA 规范的元数据（含数字签名和时间戳）两层独立技术，并同步提供检测 API 和公开检测页面 mistral.ai/verify。",
+          "region": "international"
+        },
+        {
+          "title": "GLM-5.4 零时差上线 Mistral Cloud，支持 1M token 上下文与图像输入",
+          "url": "https://aihot.news/items/tld1hlnwle6eandegfrjdz0t3",
+          "source": "AI HOT · Mistral AI：News（网页）",
+          "summary": "Mistral 宣布 Z.ai 旗舰编码与智能体模型 GLM-5.4 于发布当天（day zero）接入 Mistral Cloud，基于 Z.ai 的 Loop Transformer 架构，复用 GLM-5 基座的 28 层跨两次迭代，在不增加参数的情况下加深推理，750B 激活参数。",
+          "region": "international"
+        },
+        {
+          "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
+          "url": "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv",
+          "source": "AI HOT · X：Google AI (@GoogleAI)",
+          "summary": "Google 宣布 Gemini 4 Live 和 Gemini 4 Live Translate 开始推送。",
+          "region": "international"
+        },
+        {
+          "title": "阿里多模态「一门三杰」：可灵盖坤、字节周畅、阿里张迪同台打擂",
+          "url": "https://www.leiphone.com/category/industrynews/pFw8yy0M72dmUT0Q.html",
+          "source": "雷峰网",
+          "summary": "2026 年的 AI 视频赛道，热得发烫。而在这场混战的牌桌上，排名靠前的几家：快手可灵、字节 Seedance、阿里 HappyHorse，如果把操盘手的履历扒开，会发现一个颇有意思的巧合： 他们都出自同一个地方 —— 阿里。",
+          "region": "domestic"
+        },
+        {
+          "title": "NeurIPS 2026 首度跨三洲办会！刘铁岩成国内高校院所特邀演讲第一人",
+          "url": "https://www.leiphone.com/category/private/SFWoU0Ojav7q87zk.html",
+          "source": "雷峰网",
+          "summary": "刘铁岩是首位以国内高校或科研院所的在职学者身份，在 NeurIPS 主会场进行特邀演讲的学者。 作者丨 张岂萍 编辑丨 张 驰 2026 年 12 月 6 日至 12 日，第 40 届 NeurIPS 将首次在澳大利亚举办，主会场设于悉尼国际会议中心（ICC Sydney），巴黎与亚特兰大卫星会场则于 12 月 9 日至 13 日举行。",
+          "region": "domestic"
+        },
+        {
+          "title": "Kimi 与 16 家互联网企业的 Agent 落地观察：写给 AI 转型期的企业",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzcwMjM3ODEzOA==&mid=2247488040&idx=1&sn=f2b80cb28081988535b66f7aa5360ae0",
+          "source": "月之暗面 Kimi",
+          "summary": "从任务试点、模型评测到工程化落地与组织协作，关于 Agent 规模化应用的实践原则",
+          "region": "domestic"
+        }
+      ],
+      "industry_trends": [
+        {
+          "title": "办公Agent完成赛道级量级跃迁，规模化竞争从入口延伸到方法论与一线组织",
+          "summary": "当日信号（事实）：QuestMobile报告显示10月办公Agent合计月活1.93亿、较7月增长84.4%，千问办公4670.9万MAU居首、企业用户超5500万，移动端月活首超PC但PC使用次数仍占主导；Google把Gemini任务代办15天内从6个扩展到184个国家/地区并免费开放；Kimi与金山云等16家企业沉淀落地方法论，金山云需求平均交付周期缩短57%、并行任务量提升200%以上；WeTV在CI/CD接入面向智能体的Chrome DevTools后自动解决90%未通过性能测试、单次回归从4小时缩至30分钟；飞书AI先锋大赛以850多家企业、超1000场赛事、近10万一线先锋把采用推进到钢铁、乳业等传统产业。机制（推断）：入口与模型能力趋同后，竞争重心转向任务委托权、评测集与验收标准等组织资产。业务影响：采购应考察多端任务流转、Eval体系与一线渗透能力。验证指标：QuestMobile口径月度追踪、Gemini代办真实留存、金山云式交付数据第三方复核。"
+        },
+        {
+          "title": "Agent安全进入记忆机制与自主攻击新战线，可信基础设施与学术评审同日承压",
+          "summary": "当日信号（事实）：Princeton与Anthropic论文发现无害会话记忆的用户偏好会泛化到高风险任务产生不安全行为；Perplexity披露拦截一个窃取云凭据的自主AI智能体攻击者并溯源其服务器，另有两家公司正遭攻击；Mistral在产品与推理层上线水印+C2PA签名双层内容标记与检测，Vibe默认开启、API按调用启用并开放公开验证页；AAAI 2027收稿42,024篇、录用率跌至13.19%，AI辅助评审与高分被拒争议升温。机制（推断）：当Agent获得持久记忆、凭据操作与内容生产权限，风险面从对话越界转向记忆泛化、AI-on-AI攻击与内容溯源，信任基础设施开始产品默认化。业务影响：企业应把记忆隔离、云凭据治理、内容标记合规纳入Agent采购与审计清单。验证指标：Perplexity报告细节与受影响方回应、Mistral检测准确率第三方测试、AAAI评审改革动向。"
+        },
+        {
+          "title": "能力竞争向分发渠道、产出级评测与人才格局纵深分化",
+          "summary": "当日信号（事实）：GLM-5.4发布当天接入Mistral Cloud（750B激活参数、1M上下文）；Google推送Gemini 4 Live覆盖三端；Ai2开源MolmoWeb 2全栈（4B-27B权重、数据与训练管线）；BAIR发布FrontierCS 2，要求智能体5小时内补写并全面超越48篇论文作者原代码；DesignAsCode获ACM MM最佳论文，把平面设计重构为HTML/CSS代码生成；雷峰网梳理可灵、字节、阿里多模态负责人同源阿里；亚马逊CTO访谈披露AWS Q3收入460亿美元(+39%)、2026年资本开支约2200亿美元、与Anthropic十年超1000亿美元合作。机制（推断）：模型竞争从能力发布转向分发渠道、可复现产出级评测与组织资本外溢。业务影响：选型应同时考察渠道可得性、开源栈与产出级基准锚点。边界观察（事实）：池内另含具身榜单、芯片产学研与NeurIPS三洲办会等纵深信号，保留在综合池但不进今日必看。验证指标：GLM-5.4海外定价与用量、FrontierCS 2通过率、开源栈企业采用。"
+        }
+      ],
+      "capital_moves": [
+        {
+          "title": "当日未出现可核实的重大企业 AI 资本事件",
+          "summary": "当日唯一资本类条目为 OmAI 联汇的物理 AI 基础模型新一轮融资（雷峰网报道，继今年8月数亿元融资后再获产业资本与专业机构支持），属物理 AI/具身方向，按排除主体规则不计入企业 AI 资本判断；剔除后有效信息池无其他企业 AI 融资、收购或并购信号，本条不使用无关融资填充版面。"
+        }
+      ]
+    },
     "2026-12-02": {
       "date": "2026-12-02",
       "generated_at": "2026-12-02T10:16:30.135924+08:00",
