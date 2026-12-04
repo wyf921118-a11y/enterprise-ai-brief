@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-04",
     "2026-12-03",
     "2026-12-02",
     "2026-12-01",
@@ -105,6 +106,74 @@
     "2026-06-22"
   ],
   "briefs": {
+    "2026-12-04": {
+      "date": "2026-12-04",
+      "generated_at": "2026-12-04T10:36:48.150424+08:00",
+      "top6": [
+        {
+          "title": "OpenRouter 按真实用量和成本排名 AI 编码智能体：Claude Code 居首，换模型比换智能体更省",
+          "url": "https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc",
+          "source": "AI HOT · OpenRouter：Announcements（RSS）",
+          "summary": "OpenRouter 依据 2026 年 10 月 4 日至 11 月 2 日的 token 用量排名其平台上的 CLI 编码智能体，Claude Code 以 44.69T token（占 22.3%，环比 +74%）居专用编码智能体首位，通用智能体 Hermes Agent 以 52.54T 总量最多。",
+          "region": "international"
+        },
+        {
+          "title": "Grok Bot 工程负责人分享仓库智能体文本审计提示词",
+          "url": "https://aihot.news/items/f6a8lbw8efzb36x3cnqzbpvz5",
+          "source": "AI HOT · X：Lauren Tan（SpaceXSI，Grok Bot 工程负责人） (@poteto)",
+          "summary": "Lauren Tan 分享一个可复用提示词，用于审计仓库中面向智能体的非结构化文本（AGENTS.md、skills、cursor rules 等），将其尽可能替换为可执行代码、类型、lint 和测试。",
+          "region": "international"
+        },
+        {
+          "title": "OpenRouter 实测 4 种 Agent 跨会话记忆设计：摘要笔记以不到 1% 的 token 追平全量历史",
+          "url": "https://aihot.news/items/g7wvhko57mnad1e9ywaio0he8",
+          "source": "AI HOT · OpenRouter：Announcements（RSS）",
+          "summary": "OpenRouter 用 12 个合成会话、8 个精确问答和 Claude Haiku 5.5、GPT-6 Luna、DeepSeek V4.1 Flash 三款模型，对比全量历史、摘要笔记、检索、笔记加检索四种记忆设计。",
+          "region": "international"
+        },
+        {
+          "title": "智谱GLM-5.4上架百度词元所",
+          "url": "https://www.leiphone.com/category/industrynews/5CS8sYHGwUr85fgi.html",
+          "source": "雷峰网",
+          "summary": "12月2日，智谱新一代旗舰模型GLM-5.4已正式上线百度词元所模型市场。据百度智能云官方消息，词元所已与智谱展开深度合作，开发者在词元所上接入GLM原厂供应资源，享受可信、可靠的模型服务。 GLM-5.4是智谱首款采用Loop Transformer架构的旗舰模型，新增视觉理解能力，并将编程拓展到视频制作、游戏开发、3D建模和机械设计。",
+          "region": "domestic"
+        },
+        {
+          "title": "代码全是AI写的，云准备好了吗？",
+          "url": "https://mp.weixin.qq.com/s?__biz=MTQzMjE1NjQwMQ==&mid=2656224934&idx=1&sn=2abef04278e19bc0747560e3406cb629",
+          "source": "虎嗅APP",
+          "summary": "当写代码的不再只是工程师，云要如何接招？",
+          "region": "domestic"
+        },
+        {
+          "title": "这届「云计算春晚」，Agent站上C位",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077872&idx=1&sn=a55ea2821520983a7af2fb764ab5544b",
+          "source": "机器之心",
+          "summary": "云计算开始围绕Agent重新设计。",
+          "region": "domestic"
+        }
+      ],
+      "industry_trends": [
+        {
+          "title": "编码智能体获得真实用量坐标，云平台围绕 Agent 重构技术栈进入正面竞争",
+          "summary": "当日信号（事实）：亚马逊 re:Invent 上 CEO Matt Garman 判断 Agent 正成为云的新超级用户，AWS 发布首个自研开放权重模型 Ergo 主打编程与 Agent 任务，Aurora 为 Agent 提供独立数据库分支；阿里云主办业内首个 AI Coding 主题大会，提出模型＋工程化＋Agent infra 的放大器路径；OpenRouter 依据 10 月 4 日至 11 月 2 日真实 token 用量显示 Claude Code 以 44.69T token（占 22.3%、环比 +74%）居专用编码智能体首位；Anthropic 披露 Claude Code 仓库 6 至 9 月合并 PR 翻倍而 Revert 比例降 40% 以上；Linear 把文档纳入 MCP 智能体可操作范围。机制（推断）：编码是首个用量可计量的 Agent 场景，云厂商把 Agent 当作一等用户重构数据、推理与权限层，竞争从模型发布转向基础设施话语权。业务影响：AI Coding 选型应同时评估云栈 Agent 适配度与智能体真实用量口碑。验证指标：Ergo 与 Aurora 分支第三方采用、OpenRouter 月度用量口径、仓库质量指标变化。"
+        },
+        {
+          "title": "开源旗舰从堆参数转向算力与上下文成本工程，小模型逼近闭源的路径被多个独立来源验证",
+          "summary": "当日信号（事实）：MiniMax M4 以 2.74T 总参数、激活 66B、1M 上下文发布并将开源，技术报告直接以算力约束下的智能前沿为题，披露用华为昇腾 950DT 实现单芯片每秒 1589 token 吞吐，靠 MSA2 稀疏注意力与 MFlashKV 把部分显存需求转为 SSD 存储，并已上线 OpenRouter 支持视频输入；Ai2 开放 Molmo 3（4B/8B）加入 3D 理解；VideoRSI 让 27B 开源模型经自我进化在复杂视觉编程逼近 GPT-6.1；OpenRouter 实测摘要笔记以不到 1% token 追平全量历史记忆；微软 MAI Transcribe 2.5 以 $0.10 每小时、官方称 6 秒转写一小时音频定价。机制（推断）：算力约束下开源阵营把稀疏化、显存换存储、记忆压缩等成本工程作为主要差异化。业务影响：私有化部署与长程 Agent 的持有成本下探，选型应按每任务 token 成本而非参数量。验证指标：M4 吞吐第三方复测、摘要记忆跨场景复现、昇腾生态开放度。"
+        },
+        {
+          "title": "企业 AI 的规则与信任基础设施同日收紧：平台责任判例、密码迁移时间表与可信分发并现",
+          "summary": "当日信号（事实）：罗小黑诉拓竹 MakerWorld 著作权案一审宣判平台胜诉，法院认定用户协议、举报通道与及时下架已尽合理注意义务；NSA 要求美国国家安全系统立即加速迁移后量子密码，理由是前沿 AI 实验室私下披露的密码学发现（内容未披露）；智谱 GLM-5.4 上架百度词元所，平台以验真与征信为卖点，上线首周申请入驻供应商超 700 家、日均新增超 100 家；Founder Park 复盘 Meta Muse 与 Cursor 团队 Grok Bot 两条 PA 产品路线，发布节奏相差约 5 倍（7 个月对 7 周）；Google Play 发布全新自适应应用质量标准约束分发。机制（推断）：部署进入存量优化阶段后，瓶颈从模型能力转向治理规则与信任机制，平台责任、密码合规与可信分发首次同日形成可执行参照。业务影响：供应商与平台评估应把责任边界判例参照、加密迁移风险与分发可信度纳入采购前置清单。验证指标：同类开放平台判例走向、后量子迁移时间表、词元所入驻与真实使用数据。"
+        }
+      ],
+      "capital_moves": [
+        {
+          "title": "OceanBase A1 轮融资近尾声，数据库成为 Agent 时代新的投资焦点",
+          "summary": "12 月 1 日恒生电子公告参与蚂蚁集团旗下 OceanBase 的 A1 轮融资，总额有望超过 40 亿元，将创中国数据库行业单轮融资规模纪录，全部完成后投后估值有望超过 240 亿元，参与机构超 20 家。背景是 Agent 需要看懂多模态数据、储存上下文记忆，数据层在模型与算力之后成为新的投资焦点。金额与估值为公告及报道口径，最终交割以正式披露为准。"
+        }
+      ]
+    },
     "2026-12-03": {
       "date": "2026-12-03",
       "generated_at": "2026-12-03T10:20:06.772744+08:00",
