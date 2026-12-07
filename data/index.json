@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-07",
     "2026-12-04",
     "2026-12-03",
     "2026-12-02",
@@ -106,6 +107,74 @@
     "2026-06-22"
   ],
   "briefs": {
+    "2026-12-07": {
+      "date": "2026-12-07",
+      "generated_at": "2026-12-07T10:07:52.171763+08:00",
+      "top6": [
+        {
+          "title": "AI与密码学危机始末梳理：OpenAI与Anthropic发布联合声明，比特币跌破42000美元",
+          "url": "https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5",
+          "source": "AI HOT · 公众号：数字生命卡兹克",
+          "summary": "作者梳理了近期AI与密码学危机的完整时间线。",
+          "region": "international"
+        },
+        {
+          "title": "消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
+          "url": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9",
+          "source": "AI HOT · IT之家·人工智能",
+          "summary": "据路透社 12 月 6 日报道，美国国家安全局（NSA）拟对 AI 企业密码学研究推出大范围限制，包括要求从业者持安全许可、限制商用 AI 搜寻加密漏洞、重大发现先交 NSA 审阅。",
+          "region": "international"
+        },
+        {
+          "title": "Anthropic 员工讲解 Claude 聊天内交互式可视化的用法",
+          "url": "https://aihot.news/items/meyifrvongrxyvq6jmpjyxhtx",
+          "source": "AI HOT · X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+          "summary": "Anthropic 开发者关系的 Ado Kukic 讲解 Claude 在聊天中生成的交互式 HTML 可视化：由 Claude 根据问题从零生成、非模板套用，可点击图内元素触发下一步提示，也可直接要求“画成图”“加个滑块”或上传 CSV 让 Claude 出图。",
+          "region": "international"
+        },
+        {
+          "title": "在一起，向未来！总台2026《鸿蒙星光盛典》祝福中国科技“明天会更好”",
+          "url": "https://www.leiphone.com/category/industrynews/y0u59NAXvmIN6Ibz.html",
+          "source": "雷峰网",
+          "summary": "“让我们的笑容充满着青春的骄傲，让我们期待明天会更好……”当《明天会更好》的旋律在“奇迹之城”深圳的夜空响起，当舞台上下、屏幕内外亿万人的歌声汇聚成一股暖流，12月5日的这个夜晚，为“在一起，向未来”写下了一个温暖的注脚。",
+          "region": "domestic"
+        },
+        {
+          "title": "Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频",
+          "url": "https://aihot.news/items/xxoh229389ls5p4v77o8sx32a",
+          "source": "AI HOT · X：Clément Delangue（Hugging Face CEO） (@ClementDelangue)",
+          "summary": "Hugging Face CEO Clément Delangue 转发自己在 CBS Face the Nation 节目接受 Margaret Brennan 采访的视频。他表示采访时间太短，没能谈到开源 AI 等其他重要话题。引用内容提到 Hugging Face 是一家人工智能公司，正处于被 Nvidia 收购的过程中。",
+          "region": "domestic"
+        },
+        {
+          "title": "巴菲特之后，普通投资者该如何理解价值投资？",
+          "url": "https://www.tmtpost.com/8230811.html",
+          "source": "钛媒体",
+          "summary": "从投资机制和收益来源来看，价值投资实际上存在两条不同的路径：一条是以数学模型、统计规律和机械纪律为基础的量化规则型价值投资；另一条是以商业理解、企业研判和长期资本配置为基础的哲学认知型价值投资。",
+          "region": "domestic"
+        }
+      ],
+      "industry_trends": [
+        {
+          "title": "AI 密码学治理从迁移时间表升级为研究行为管制，头部厂商首次联合表态",
+          "summary": "当日信号（事实）：路透社 12 月 6 日报道 NSA 拟对 AI 企业密码学研究推出大范围限制——从业者持安全许可、限制商用 AI 搜寻加密漏洞、重大发现先交 NSA 审阅，谷歌、OpenAI 及 Anthropic 已暂停相关研究；同日 OpenAI 与 Anthropic 发布联合声明，市场层面比特币跌破 42000 美元。机制（推断）：监管方将前沿 AI 的密码分析能力视为国家安全双刃剑，试图以许可制和先行审查把发现权集中于 NSA，企业侧则以暂停研究与联合声明回应合规压力。业务影响：依赖公开安全研究成果的企业安全团队获取通道收窄，跨国 AI 公司研究合规成本上升，加密相关金融资产波动加剧。验证指标：草案是否成文及其适用范围、暂停研究的实际范围与时长、其他厂商是否跟进表态、比特币价格对后续政策细节的反应归因。区分：NSA 限制与厂商暂停为事实报道，比特币下跌与声明的因果链路为推断。"
+        },
+        {
+          "title": "AI 产出规模与人侧消化能力失衡，厂商把审查与引导界面产品化",
+          "summary": "当日信号（事实）：GitHub 工程团队重构 Copilot 应用 Diff 界面，可流畅打开 2200 个文件、超 100 万行变更、400 多条行内评论的 PR，其自述背景是 AI 编码智能体生成 PR 的速度已超审查人员消化能力、瓶颈从写代码转到读代码，标题转述的研究结论称人类审查 200 行就开始掉质量；Anthropic 员工同期演示两项人机界面能力——Claude 聊天内从零生成交互式 HTML 可视化（可点击、可加滑块、可上传 CSV 出图），以及 Claude Code /goal 以会话级 Stop prompt hook 驱动目标检查、每次拒绝附引导理由直到条件达成。机制（推断）：渲染层按确定/动态高度拆分虚拟化解决规模消费问题，Stop hook 把验收条件编码进控制流解决自主循环治理问题，方向一致——都指向把“人如何消化与约束 AI 产出”做成产品能力。业务影响：企业采用 coding agent 的边际收益将由审查吞吐量决定，审查界面与流程治理成为新采购重点；goal 类机制为 agent 自主循环提供了可治理样例。验证指标：agent 高产团队的 PR 平均审查时长、审查覆盖率与缺陷逃逸率实测变化，/goal 类功能在真实仓库的目标达成率与 token 成本。区分：三条均为事实报道/演示，“200 行掉质量”与机制归因为推断或转述，未经第三方验证。"
+        },
+        {
+          "title": "AI 内容经济与生态资本化的规则化：平台分成、并购整合与价值框架同日显性",
+          "summary": "当日信号（事实）：YouTube 宣布停止为 100% AI 生成曲目支付音乐订阅分成、收益流向真人创作者，并提供下架模仿嗓音 AI 歌曲的工具、推荐中优先真人音乐；Hugging Face CEO 在 CBS 采访中确认公司正处于被 Nvidia 收购过程中并遗憾未谈开源话题；钛媒体在巴菲特去世后讨论价值投资两条路径——量化规则型与哲学认知型；雷峰网报道鸿蒙终端设备数破 1 亿台并以“黑土地”生态叙事传播。机制（推断）：平台开始用货币化规则直接区分 AI 产出与人类创作的价值，开源 AI 标志性公司通过并购完成资本归属重排，二者共同指向 AI 经济价值的分配规则进入重写期；价值投资框架与鸿蒙生态叙事分别从资本判断和国内生态传播侧提供背景坐标。业务影响：依赖平台分成的 AI 内容生产模型需重估，采用开源 AI 栈的企业需准备控制权变更风险预案。验证指标：Spotify、Apple Music 等是否跟进纯 AI 曲目分成政策，Nvidia-HF 交易交割与监管审查结果，各平台披露的 AI 曲目流量占比。区分：四条报道均为事实，但“分成规则成为平台普遍策略”与“开源生态独立性系统性受损”仍属推断；巴菲特一文与鸿蒙盛典与 AI 行业无直接事件因果，仅作商业框架与生态背景，不能作为 AI 行业因果证据。"
+        }
+      ],
+      "capital_moves": [
+        {
+          "title": "Hugging Face 被 Nvidia 收购进行中，开源 AI 生态标志性公司进入资本归属重排",
+          "summary": "Hugging Face CEO Clément Delangue 在 CBS Face the Nation 采访的引用内容中确认公司正处于被 Nvidia 收购的过程中，其本人表示采访时间太短、未能谈到开源 AI 等重要话题。交易金额、条款、时间表与监管状态均未披露，交割尚未完成。对企业的影响在于：以 HF 为默认开源模型与工具栈的团队需评估控制权变更后的许可、服务与路线风险。今日信息池中除此之外无其他合格企业 AI 资本事件（比特币价格波动属市场行情，非资本事件）。"
+        }
+      ]
+    },
     "2026-12-04": {
       "date": "2026-12-04",
       "generated_at": "2026-12-04T10:36:48.150424+08:00",
