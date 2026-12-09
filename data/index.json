@@ -1,5 +1,7 @@
 {
   "dates": [
+    "2026-12-09",
+    "2026-12-08",
     "2026-12-07",
     "2026-12-04",
     "2026-12-03",
@@ -107,6 +109,142 @@
     "2026-06-22"
   ],
   "briefs": {
+    "2026-12-09": {
+      "date": "2026-12-09",
+      "generated_at": "2026-12-09T13:36:33.740504+08:00",
+      "top6": [
+        {
+          "title": "Anthropic 解析 Claude agent harness 反模式并发布 harness-audit 与 prompt-audit 审计命令",
+          "url": "https://aihot.news/items/s8gkkfb024qfp3chqtkcgly37",
+          "source": "AI HOT · Anthropic：Claude.dev 开发者博客（RSS）",
+          "summary": "Anthropic 开发者博客总结了几类拖累新版 Claude 的 harness 反模式，包括验证仪式、冗余评审、推理脚手架、固定流程、狭窄工具、强制子智能体分工和过小 token 预算等，并在 support-desk 基准上量化其代价，如逐次工具调用评审使单票成本升约 89%，强制委派专家升约 55%。",
+          "region": "international"
+        },
+        {
+          "title": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制",
+          "url": "https://aihot.news/items/ird94foverpioc7i9ypcc8lop",
+          "source": "AI HOT · Google DeepMind：Blog（RSS）",
+          "summary": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑：可通过点击或提示词隔离单个物体编辑，把平面图拆成背景、物体、文字等图层，并支持透明背景、hex 精确取色、SVG 可编辑文本和场景自适应效果。",
+          "region": "international"
+        },
+        {
+          "title": "Anthropic 员工演示 Claude artifact 连接应用的使用方式与权限控制",
+          "url": "https://aihot.news/items/mrq0eibgqalokxhfren2xxklk",
+          "source": "AI HOT · X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+          "summary": "Anthropic 开发者关系员工 Ado 演示 Claude artifact 如何连接外部应用：首次使用时 Claude 会列出将调用的应用和工具并请求批准，可单独关闭某个工具，让看板只能读 Asana 而不能修改，自定义 connector 也支持。",
+          "region": "international"
+        },
+        {
+          "title": "在个人终端上思考与行动｜MiniCPM5-15B-A2.5B 原生端侧智能体基座发布并开源",
+          "url": "https://www.leiphone.com/category/industrynews/k5KO6rkPvXUdDznE.html",
+          "source": "雷峰网",
+          "summary": "在真实世界的工作流中，无论是构建一个代码工程，还是推进一项多阶段研究，模型面对的都不是单步的问答，而是环环相扣的决策链条。没有强大的推理作为支撑，长程规划极易在连续的交互中偏离轨道；而缺乏对真实工具环境的广泛经验，精妙的推演也只能停留在纸面。 强大的推理能力决定了思考的上限，丰富的环境交互决定了行动的广度，两者的合流，才是智能体走向实用化的前提。",
+          "region": "domestic"
+        },
+        {
+          "title": "梁汝波亲自直管大模型，字节跳动为何大改组织架构",
+          "url": "https://www.tmtpost.com/8233786.html",
+          "source": "钛媒体",
+          "summary": "从这封全员信来看，职能化是手段，提升“计算换智能”的效率是目的，“勇攀高峰”是目标。",
+          "region": "domestic"
+        },
+        {
+          "title": "让 AI 流程更可控，人工审批接入主流办公软件",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MDkyOTY3NA==&mid=2247488809&idx=1&sn=c8e547712478f518dde356dffaa69092",
+          "source": "Dify",
+          "summary": "告别来回切窗口，在飞书、钉钉、企业微信里就能一键确认 AI 工作流，并且通过外部监控平台追踪共享工作流的每一步执行详情，让审批更便捷，执行过程更透明。",
+          "region": "domestic"
+        }
+      ],
+      "industry_trends": [
+        {
+          "title": "Agent 的成本与风险开始由 harness 层定价：反模式被量化、审计命令产品化、开放权重给出成本锚",
+          "summary": "当日信号（事实）：Anthropic 量化 harness 反模式代价——逐次工具调用评审使单票成本升约 89%、强制委派专家升约 55%，并发布 harness-audit 与 prompt-audit 审计命令；OpenRouter 实测技能按需加载减少 91%-94% 输入 token；MiniMax Code 在 230 任务盲测中与 Claude Code 得分无显著差异、加权成本低 55.1% 且开源；Amazon Ergo 以 1.1 万亿总参、550 亿激活的开放权重把输入价锚在每百万 token 1 美元。机制（推断）：模型能力趋同后，同一任务的产出成本与风险主要由 harness 配置决定，厂商开始把 harness 变成可测量、可审计的对象。业务影响：采购应要求 harness 审计报告、单任务 token 预算与工具级权限清单，Claude artifact 的单工具启停与 worktree 隔离同日演示了权限界面方向。验证指标：第三方复现同质量成本差、越权测试通过率、按公开单价核对的实付账单。反例与边界：数字均来自厂商自测，Ergo 在科学推理类任务与 GPT-6 Astra 仍差 46.6 个百分点。"
+        },
+        {
+          "title": "图像模型主轴从『生成质量』切换为『结构化编辑资产』，并借全线入口铺开分发",
+          "summary": "当日信号（事实）：Google DeepMind 发布 Nano Banana 3，主打点击级物体编辑、图层拆分、透明 PNG、HEX 取色与 SVG 可编辑文本，同日铺进 Search、Flow、Gemini 应用与 Pics，并上线 Krea、fal 第三方平台；第三方实测确认编辑能力大幅升级，但生图质量几乎无提升、基模仍为 Gemini 3.6 Flash，作者引述 API 单次约 0.34 美元。机制（推断）：生成质量商品化后，增量价值转向生成物的可编辑性与结构化程度——图层意味着生成物变成可进设计链路的资产而非一次性像素；分发上则复用搜索与创作入口的存量流量。业务影响：内容与电商素材团队可把 AI 产出纳入多轮编辑流水线，验收应改为图层保真度、文本可编辑性与单位成本，而非主观画质。验证指标：Krea 与 fal 等独立平台的调用量、『代码生成视觉』等竞争路线的响应、0.34 美元口径的官方复核。反例与边界：实测为单一作者非系统盲测，搜索入口铺开的灰度节奏未披露。"
+        },
+        {
+          "title": "企业 AI 落地进入治理交付期：审批入办公 IM、大厂给出生产链路量化坐标、组织与监管同步收紧",
+          "summary": "当日信号（事实）：Dify 把人工审批接入飞书、钉钉、企业微信并把子流程追踪对接 OpenTelemetry 与 Langfuse，同时上架千问办公连接器市场；钉钉新版本支持聊天转交 AI 继续办理；淘宝首次披露资金链路功能（免定卡）以 agent 为执行主体扛住大促流量，海信经流程改造把首轮验证通过率从约 40% 提升到 90% 以上；字节跳动 CEO 梁汝波发全员信亲自直管 Seed 大模型部门，以职能化提升『计算换智能』效率；监管侧 Amodei 回应加州州级法案，微软 Brad Smith 提出含云 KYC 与前沿模型政府评估的五步方案，Suleyman 呼吁法律界定安全前沿。机制（推断）：入口与模型能力的竞争压力正传导为治理与组织改造，审批监控集成、生产流程再造与集团组织集中同时发生，州级立法进入实操将抬高供应链审计成本。业务影响：采购应把 IM 审批集成、可观测性对接、云 KYC 合规链路与首轮通过率纳入验收清单，并把供应商研发汇报线稳定性纳入尽调。验证指标：改造数据第三方复核、加州法案成文进度、Seed 后续发布节奏。边界：多为厂商自述口径；池内另含意识哲学类概念纲领，其假说分级与对抗性红队方法仅作认知治理思辨参照。"
+        }
+      ],
+      "capital_moves": [
+        {
+          "title": "当日未出现可核实的重大企业 AI 资本事件",
+          "summary": "剔除硬件、芯片、医药与泛科技融资后，今日公开分析池内没有企业 AI、SaaS、Agent 或大模型应用方向的融资、收购与并购事件，不使用无关融资填充版面。行业侧的开源发布（MiniMax Code、MiniCPM、Amazon Ergo）均非资本事件，已按技术信号处理。"
+        }
+      ]
+    },
+    "2026-12-08": {
+      "date": "2026-12-08",
+      "generated_at": "2026-12-08T13:06:19.844987+08:00",
+      "top6": [
+        {
+          "title": "Claude Code 推出 advisor 功能，可在关键节点引入另一个模型提供建议",
+          "url": "https://aihot.news/items/kxef0jx6pfcpc567rswg6ftfh",
+          "source": "AI HOT · X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+          "summary": "Anthropic 的 Ado Kukic 介绍 Claude Code 新的 advisor 功能：用户指定顾问模型，Claude 在选择方案前、同一错误反复出现时、说 done 之前等时机调用它，顾问能看到完整对话和工具调用结果并返回建议；若建议与证据冲突，Claude 会说明而不盲从。",
+          "region": "international"
+        },
+        {
+          "title": "Grok Bot 工程负责人批驳 software factory 一词，给出用 Agent 改进代码库的七大类技术清单",
+          "url": "https://aihot.news/items/vvv37dul17gqokz1zmxrrymkl",
+          "source": "AI HOT · X：Lauren Tan（SpaceXSI，Grok Bot 工程负责人） (@poteto)",
+          "summary": "Lauren Tan 表示 software factory 一词语义已被稀释成空洞行话，呼吁工程师更具体地讨论能真正改善 Agent 效果的技术。",
+          "region": "international"
+        },
+        {
+          "title": "商汤大装置携手昆明市呈贡区，打造万P国产智算集群",
+          "url": "https://www.leiphone.com/category/ai/crXC0fIjlcPkjxkk.html",
+          "source": "雷峰网",
+          "summary": "12月4日-6日，2026腾冲科学家论坛举行，诺贝尔奖、图灵奖得主以及120余位院士、98位国内外大学校长在内的千余位专家学者和企业家、金融家代表齐聚腾冲，以“科学·智创世界绿引未来”为主题，共话人工智能、科技创新与产业发展。 在开幕式仪式现场， 云南省昆明市呈贡区与商汤大装置正式签约 ，商汤云南智算集群建设项目落地呈贡区。",
+          "region": "domestic"
+        },
+        {
+          "title": "“Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651298780&idx=1&sn=c2c9acc2d1b2766ecbdb789c27fdd22d",
+          "source": "InfoQ",
+          "summary": "“Vibe Coding，这行太残酷了。”",
+          "region": "domestic"
+        },
+        {
+          "title": "中国电信举行资本生态合作论坛，蚂蚁灵波等企业参与战略签约",
+          "url": "https://www.leiphone.com/category/industrynews/1XxyZ5Ni9py4mOft.html",
+          "source": "雷峰网",
+          "summary": "近日，中国电信资本生态合作论坛上，蚂蚁灵波科技作为产业代表之一，与中国电信签署了资本生态战略合作协议。据悉，中国电信将与包括蚂蚁灵波在内的产业合作伙伴，共同探索具身智能等前沿技术在企业数字化进程中的实践，通过产投联动、生态协同，推动技术、产业与应用场景深度融合。",
+          "region": "domestic"
+        },
+        {
+          "title": "Preferred Networks 推出翻译专用 LLM PLaMo 3 Translate 8B API，价格低至海外翻译 API 的 1/30 以下",
+          "url": "https://aihot.news/items/hknqa4a6he7eogo0c6113vbmf",
+          "source": "AI HOT · Preferred Networks：AI 研究与产品",
+          "summary": "Preferred Networks 于当日开放翻译特化型 LLM PLaMo 3 Translate 8B 的 API，开发者无需自备 GPU 即可通过 PLaMo 服务器对网站、应用、游戏等实现 53 种语言的高质量自动翻译。",
+          "region": "domestic"
+        }
+      ],
+      "industry_trends": [
+        {
+          "title": "算力从“交付机柜”转向“卖Token”，推理单价下行压力开始反向压到模型定价",
+          "summary": "呈贡区与商汤大装置签约共建国产智算中心，一期年内4100P、分期扩至10000P，并明确探索Token工厂运营模式、定位服务西南与南亚东南亚（事实）；同日 Preferred Networks 开放8B翻译专用模型API，自述价格低于海外同类1/30（公司口径）。两端同时压价：供给端新增绿电加国产算力，需求端窄任务专用模型把单位推理成本打到极低，竞争轴由能力展示转向每任务成本与供给地合规（推断）。采购上可能出现按调用量计价的推理合同，锁价与供给过剩后的反向议价并存；产品路线应把多语本地化从项目制改为流水线，并用专用小模型替代通用模型的翻译调用。边界：1/30无SLA与质量基准，一期能否年内投产、电价与卡型未披露，不能据此断言算力过剩或价格战全面化。验证指标：Token工厂计价单位与SLA、跨境时延实测、翻译API第三方盲测与限流条款。"
+        },
+        {
+          "title": "抽象层平台退场，agent价值回落到自有代码库与工程实践",
+          "summary": "Anything 宣布停止AI应用构建与托管：12月11日关编辑器、2027年1月4日关托管、3月4日删除代码与密钥，建议迁往对手Replit，自称150万开发者、曾获1100万美元融资并称上线两周ARR 200万美元（事实）。同日 Grok Bot 工程负责人 Lauren Tan 批评“software factory”已成空洞行话，呼吁只讨论能真正改善agent效果的具体技术（观点）。机制：模型能力持续下沉到IDE与仓库工具后，中间抽象层失去差异化，用户资产反被托管方挟持，竞争焦点回到自有代码库、评测集与工程实践（推断）。影响：采购须写入导出格式、密钥托管、退出演练与供应商现金跑道条款；企业路线应倾向自有仓库加可替换工具链，而非单点无代码平台。反例与边界：关停原因未披露，用户数与ARR为自我宣称，单例不足以证明趋势，材料内年份口径亦需核实。验证指标：迁移完成率与数据删除纠纷、同类平台留存与融资、被点名技术清单的可复现指标。"
+        },
+        {
+          "title": "迁移与纠错成本成为新验收指标：软件侧靠模型互审，硬件侧靠跨构型数据复用",
+          "summary": "Claude Code 上线 advisor：用户指定第二模型，在选方案前、同一错误反复出现时、宣布完成前被调用，顾问可看完整对话与工具结果，建议与证据冲突时主模型须说明而非盲从（厂商员工介绍）。蚂蚁灵波与中国电信签署资本生态战略合作，其 LingBot-VLA 2.0 以6万小时真实数据、17个品牌20余种构型预训练，后训练少量数据与算力即可跨构型迁移，智慧药房已在多门店运营，但承认换门店需重新采数与调动作（公司口径）。两者共用一套机制：通用底座加关键节点校验或低价适配，把成本从单次能力上限转到新场景迁移与纠错（推断）。采购含义是验收指标改为新增门店上线工时与数据量、顾问建议采纳率与增量token；运营商类渠道可能成为落地闸门。边界：均无第三方复测，合作协议无金额与股权。验证指标：采纳率与缺陷逃逸、迁移工时与数据量、协议是否转为订单。"
+        }
+      ],
+      "capital_moves": [
+        {
+          "title": "今日无合格的企业AI/SaaS/Agent/大模型应用资本动作",
+          "summary": "当日材料池中无融资、投资、收购或并购事件。I2 提及 Anything 于2025年9月获1100万美元融资并斥资200万美元购域名，属历史融资且当日事件为业务关停，不计入资本动作；I4 中蚂蚁灵波与中国电信签署的是资本生态战略合作协议，未披露金额、股权与交割条件，仅可视为渠道与生态绑定，不作为资本事件计入。若后续出现协议落地为实际出资或订单，将另行跟踪。"
+        }
+      ]
+    },
     "2026-12-07": {
       "date": "2026-12-07",
       "generated_at": "2026-12-07T10:07:52.171763+08:00",
