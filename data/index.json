@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-10",
     "2026-12-09",
     "2026-12-08",
     "2026-12-07",
@@ -109,6 +110,74 @@
     "2026-06-22"
   ],
   "briefs": {
+    "2026-12-10": {
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T14:25:19.011672+08:00",
+      "top6": [
+        {
+          "title": "Google 宣布 Gemini agent for business 今日起全球推出",
+          "url": "https://aihot.news/items/c7mjld28rsiewm5w08u7v9nss",
+          "source": "AI HOT · X：Sundar Pichai (@sundarpichai)",
+          "summary": "Sundar Pichai 宣布 Gemini agent for business 于当日开始全球推出。",
+          "region": "international"
+        },
+        {
+          "title": "Google AI Ultra 订阅者可在 Amp、OpenCode 等第三方编码 Agent 中使用 Gemini 4",
+          "url": "https://aihot.news/items/jtlb30g27wqyt8d2ost34n8b6",
+          "source": "AI HOT · Google Blog：AI（RSS）",
+          "summary": "Google 推出试点，Google AI Ultra 订阅者可获独立月度额度，在 Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 中直接使用 Gemini 4 模型，试点持续到 2027 年 1 月 9 日。",
+          "region": "international"
+        },
+        {
+          "title": "Anthropic 推出 Claude 电子表格编辑 Beta 功能，支持 250+ 函数",
+          "url": "https://aihot.news/items/f0cqclcxeaqzrww0s0sucjdc6",
+          "source": "AI HOT · X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+          "summary": "Anthropic 推出 Claude 电子表格编辑功能的 Beta 版，公式保留在单元格中可核查每个数字的来源，Claude 每次改动会以轮廓高亮并支持单独撤销。",
+          "region": "international"
+        },
+        {
+          "title": "大模型之后，大厂开始重做自己",
+          "url": "https://www.tmtpost.com/8235245.html",
+          "source": "钛媒体",
+          "summary": "当AI成为一家公司的核心生产力，原来的公司组织方式还够用吗？",
+          "region": "domestic"
+        },
+        {
+          "title": "豆包工作 AI 同事“入职”企业，怎样才算真正上岗？",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODIzNTc2MA==&mid=2661081163&idx=1&sn=d617f7ced5e17e5fb1251e10bed88124",
+          "source": "钛媒体",
+          "summary": "钛度要点：豆包工作 AI 同事从共创试用走向全面开放，把这接得住、跟得动、交得回这三件事变成了一套可以被更多企业直接开通、直接委派、统一管理的团队基础设施。",
+          "region": "domestic"
+        },
+        {
+          "title": "AI真的会毁灭人类吗？",
+          "url": "https://mp.weixin.qq.com/s?__biz=MTQzMjE1NjQwMQ==&mid=2656226295&idx=4&sn=eab267c57ae15bbcdcbc482276d45199",
+          "source": "虎嗅APP",
+          "summary": "当AI末日论成为主流叙事，我们还应该怎样讨论AI安全？",
+          "region": "domestic"
+        }
+      ],
+      "industry_trends": [
+        {
+          "title": "企业Agent入口战转向治理与组织收拢的双线竞争",
+          "summary": "企业Agent入口竞争今日呈两条线：产品侧，Google将Gemini agent for business全球推出，管理员可选Claude、OpenAI下周接入，治理组件成企业版标配；豆包工作AI同事向全部飞书客户开放，以员工身份接活、决策交还负责人。组织侧，阿里把钉钉、千问办公、Qoder、瓴羊收进陈宇森统筹的企业AI事业部，字节由梁汝波兼任Seed Model负责人，跨业务同源投入收归最高决策层。机制上，竞争从模型绑定转向管理台、组织身份与资源调配效率。采购方应验证租户开通率与任务闭环成功率，并在合同中考虑供应商产品归并与路线更替风险。"
+        },
+        {
+          "title": "旗舰模型分发从API计量转向订阅通道，锁定与退出成本重新定价",
+          "summary": "模型分发与单位经济出现新信号：Google试点允许AI Ultra订阅者在Amp、OpenCode、OpenClaw等七款第三方编码Agent中直用Gemini 4，独立额度、试点至2027年1月9日；OpenClaw已实现免API key订阅直连。这打破按token计费的默认路径，编码Agent用量成本可能从API迁到消费订阅。同日Thinking Machines把微调模型一键上线为生产API但不导出权重，以运维便利换取更深锁定；Grok Build把网页进入提速6.8倍当竞争指标。企业应关注订阅通道商用条款与数据边界、试点后正式定价，以及不导出权重的退出成本，勿被短期成本红利引入新依赖。"
+        },
+        {
+          "title": "Agent验收转向可复算可靠性坐标，算力链合规与金融联动风险显性化",
+          "summary": "验收出现可复算坐标：Cloudflare把安全审计编排改为代码harness，盲测10个已知漏洞找到7个、约90%一致率、单次15-100美元；CMU用第二家模型外挂审查对话14类风险；平克与亚历山大论战把治理焦点拉回失控Agent等现实风险。风险侧：Nvidia补交10-Q承认出口违规合理可能并披露SEC、DOJ等多方调查，风险因素从3项扩至11项，含对GPU租赁伙伴最高1180亿美元担保；杰富瑞测算半导体ETF与铜矿股联动约0.6，AI溢价约占铜价9%，算力预期已进大宗商品定价。企业验收Agent应看一致率与端到端交付，并把供应链合规与算力资本周期纳入情景。"
+        }
+      ],
+      "capital_moves": [
+        {
+          "title": "当日未出现可核实的重大企业 AI 资本事件",
+          "summary": "今日资本类合格材料为空，剔除芯片、医药与泛科技融资后，无足以判断资本方向的企业AI融资或并购信号。Nvidia担保与多方调查属风险披露而非资本交易，已归入行业趋势分析；本栏不以无关融资填充版面，待出现可核实交易再作方向判断。"
+        }
+      ]
+    },
     "2026-12-09": {
       "date": "2026-12-09",
       "generated_at": "2026-12-09T13:36:33.740504+08:00",
