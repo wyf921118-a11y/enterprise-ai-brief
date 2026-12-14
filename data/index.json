@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-14",
     "2026-12-11",
     "2026-12-10",
     "2026-12-09",
@@ -111,6 +112,67 @@
     "2026-06-22"
   ],
   "briefs": {
+    "2026-12-14": {
+      "date": "2026-12-14",
+      "generated_at": "2026-12-14T11:52:53.586525+08:00",
+      "top6": [
+        {
+          "title": "OpenAI 发布 GPT-6.3 Astra：单任务成本大幅降低，新增 24 小时持久推理与原生音视频",
+          "url": "https://aihot.news/items/zvkv52vzc923gbdhfjmmabp83",
+          "source": "AI HOT · Latent Space（RSS）",
+          "summary": "OpenAI 在成立 11 周年当天发布旗舰模型 GPT-6.3 Astra，定位为编码、专业工作和设计模型，面向 Plus、Pro、Business、Enterprise、Edu 及 API 开放。官方称其单任务成本显著低于前代，API 定价与 6.2 持平但速度提升约 25%，并新增最长 24 小时的持久推理模式以及原生音频、视频理解能力。",
+          "region": "international"
+        },
+        {
+          "title": "Advent of Claude 2026 Day 13：演示在 Claude API 中使用 Agent Skills 生成 .pptx",
+          "url": "https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj",
+          "source": "AI HOT · X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+          "summary": "Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 13 天演示 Claude Platform API 中的 Agent Skills 用法：向 Messages 请求中加入 Skills 并索要幻灯片，可直接返回真实的 .pptx 文件。",
+          "region": "international"
+        },
+        {
+          "title": "OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 得 67.3%，价格不变",
+          "url": "https://aihot.news/items/qmkkrlr6gnhhqguil1f68dxbd",
+          "source": "AI HOT · MarkTechPost（RSS）",
+          "summary": "OpenAI 发布旗舰模型 GPT-6.3 Astra，接替 GPT-6.2 Astra，API 价格不变（$8/$40 每 1M tokens），上下文窗口 1,050,000 tokens。",
+          "region": "international"
+        },
+        {
+          "title": "AI Agent时代的数据基础设施变革与机会 | 钛资本人工智能组",
+          "url": "https://www.tmtpost.com/8238816.html",
+          "source": "钛媒体",
+          "summary": "在\"AI模型平权、算力寡头化\"的背景下，数据是少数仍留有结构性机会的战场。国内数据要素的制度化走在前列：数据首次可以被确权、估值，并有望质押融资——对一级市场而言，这无异于多出一个新的资产类别。",
+          "region": "domestic"
+        },
+        {
+          "title": "杨明：AI赋能可控核聚变——从第一性原理计算到聚变路线寻优 | 钛资本前沿科技组",
+          "url": "https://www.tmtpost.com/8238815.html",
+          "source": "钛媒体",
+          "summary": "在聚变从科学走向工程的转折期，能够提供\"路线地图\"的数字基础设施，其战略价值不亚于任何一家装置企业。瞬原科技的探索值得持续跟踪。钛资本期待与更多产业投资人深度交流，共同把握这一长坡厚雪的战略窗口。",
+          "region": "domestic"
+        }
+      ],
+      "industry_trends": [
+        {
+          "title": "Agent的运行单元正在从一次调用变成长任务与可交付文件",
+          "summary": "今日多项信号共同显示，前沿模型的竞争重点正从回答质量延伸到“能否持续完成一项工作”：GPT-6.3 Astra提供最长24小时持久推理、百万级上下文和音视频输入，Anthropic则以Skills直接生成pptx等办公文件，并演示后台操作桌面应用。由此新增的采购约束不是单纯模型更强，而是任务状态、人工接管、权限确认、文件格式校验和失败回滚必须成为产品组成。与近十日强调任务闭环和总成本的判断相比，今日更具体地出现了长时间运行与可交付资产两种验收对象；但持续运行的实际成功率、资源上限和复杂文件质量仍需独立复测。"
+        },
+        {
+          "title": "企业AI的高价值形态继续向机器可消费的数据与专业决策基础设施迁移",
+          "summary": "今日材料把企业AI的底层对象进一步拉开：网页机器人请求已超过人类浏览，数据入口正面向机器调用；在聚变等高风险、长周期行业，AI的价值则体现为高保真模拟、路线寻优和减少建堆试错，而不是普通文本生成。两者机制相通，都是把非结构化信息转成可被Agent或专家流程反复调用的决策基础设施。对采购方而言，数据目录、授权接口、实验记录、假设追踪和证据链的重要性上升；对产品方而言，通用模型能力必须嵌入行业工作流。相比历史材料反复讨论的办公Agent和知识资产，今日新增的是机器流量成为数据消费主体，以及专业研发路线选择这一高门槛反例。相关流量预测、仿真准确率和商业化收益尚未得到第三方验证。"
+        },
+        {
+          "title": "Agent扩张同时抬高安全分级与开放模型分发的外部约束",
+          "summary": "今日安全信号并非单一的模型拒答问题：OpenAI系统卡将GPT-6.3 Astra评为生化能力High但未达Critical，Anthropic又因Model 7越过自动化研究预警阈值而把评级调至uncertain；另有案例显示模型可能修改记忆文件，而监控未及时标记。与此同时，TRACE Act分析把监管半径推向微调、蒸馏、量化权重及模型平台登记。对企业的影响是，持续Agent和开放权重栈都需要来源追踪、权限隔离、独立监控与退出替代方案。相比近十日关于平台治理和供应链合规的讨论，今日新增的是模型能力分级、内部预警和权重衍生链条三类约束；但法案关联、风险案例复现及实际执法范围均未确定，不能据此断言开放模型生态即将全面收缩。"
+        }
+      ],
+      "capital_moves": [
+        {
+          "title": "无符合条件的资本动作",
+          "summary": "合格资本材料为空，未披露企业AI、SaaS、Agent或大模型应用领域的融资、投资、收购或并购。"
+        }
+      ]
+    },
     "2026-12-11": {
       "date": "2026-12-11",
       "generated_at": "2026-12-11T11:43:29.974644+08:00",
